@@ -1,0 +1,16 @@
+{
+  "name": "mini-projet-backend",
+  "version": "1.0.0",
+  "description": "Backend NodeJS Natif pour Gestion RDV Santé",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
